@@ -45,3 +45,6 @@ frontend/public/video.mp4
 video-source/
 frontend/public/1203*.mp4
 .vercel
+
+# Devpost build artifacts / scratch frames
+devpost-media/not-for-devpost/
